@@ -1,0 +1,44 @@
+{
+  "name": "german-it-job-scraper",
+  "version": "1.0.0",
+  "buildTag": "latest",
+  "env": {
+    "APIFY_HEADLESS": "1",
+    "APIFY_MEMORY_MBYTES": "4096",
+    "APIFY_TIMEOUT_AT": "7200000"
+  },
+  "input": {
+    "title": "German IT Job Scraper Input",
+    "type": "object",
+    "schema": {
+      "jobKeywords": {
+        "title": "Job Keywords",
+        "type": "array",
+        "description": "Keywords für die Jobsuche",
+        "prefill": ["Softwareentwickler", "IT", "Programmierer", "Developer", "Systemadministrator", "DevOps", "Data Scientist", "Cloud Engineer"],
+        "default": ["Softwareentwickler", "IT", "Programmierer", "Developer", "Systemadministrator", "DevOps", "Data Scientist", "Cloud Engineer"]
+      },
+      "location": {
+        "title": "Standort",
+        "type": "string",
+        "description": "Gebietssuche (Köln, Bonn, PLZ 5xxx)",
+        "prefill": "Köln",
+        "default": "Köln"
+      },
+      "maxJobListings": {
+        "title": "Maximale Anzahl Job Listings",
+        "type": "integer",
+        "description": "Maximale Anzahl der zu scrapenden Job Listings pro Portal",
+        "prefill": 50,
+        "default": 50
+      },
+      "contactSearch": {
+        "title": "Kontaktdaten recherchieren",
+        "type": "boolean",
+        "description": "Soll nach Kontaktdaten von IT-Leitern und Personalentscheidern gesucht werden?",
+        "prefill": true,
+        "default": true
+      }
+    }
+  }
+}

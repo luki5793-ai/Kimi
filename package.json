@@ -1,0 +1,28 @@
+{
+  "name": "german-it-job-scraper",
+  "version": "1.0.0",
+  "description": "Apify Actor zum Scrapen von deutschen IT-Jobs und Kontaktdatenrecherche",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "node src/main.js",
+    "test": "echo \"No tests yet\" && exit 1"
+  },
+  "keywords": [
+    "apify",
+    "scraper",
+    "jobs",
+    "germany",
+    "it",
+    "software"
+  ],
+  "author": "AI Assistant",
+  "license": "MIT",
+  "dependencies": {
+    "apify": "^3.1.0",
+    "axios": "^1.6.0",
+    "cheerio": "^1.0.0-rc.12",
+    "xlsx": "^0.18.5",
+    "puppeteer": "^21.5.0",
+    "playwright": "^1.40.0"
+  }
+}
